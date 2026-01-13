@@ -1,0 +1,20 @@
+{
+    "configurations": [
+        {
+            "name": "Linux",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "/usr/include/SDL2",//A potentiellement changer
+                "${workspaceFolder}/glimac/third-party/glad/include",
+                "${workspaceFolder}/glimac/third-party/glfw/include",
+                "${workspaceFolder}/glimac/third-party/glm"
+            ],
+            "defines": [],
+            "compilerPath": "/usr/bin/g++",
+            "cStandard": "c17",
+            "cppStandard": "c++17",
+            "intelliSenseMode": "linux-gcc-x64"
+        }
+    ],
+    "version": 4
+}
